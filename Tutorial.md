@@ -40,6 +40,7 @@ var imageEditor = new tui.component.ImageEditor('#my-image-editor canvas', {
 imageEditor.loadImageFromURL('img/sampleImage.jpg', 'My sample image')
 ```
 
+<br>
 ## More..
 See the API page and the sample page
 * API: http://nhnent.github.io/tui.component.image-editor/latest/
