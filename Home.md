@@ -1,1 +1,1 @@
-Welcome to the tui.component.image-editor wiki!
+* [Tutorial](https://github.com/nhnent/tui.component.image-editor/wiki/Tutorial)
