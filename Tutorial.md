@@ -17,7 +17,8 @@ Load first the dependencies, and then load `image-editor.js` or `image-editor.mi
 ImageEditor needs a division element having a canvas element.<br>
 And **the division element must have own (css)height.**
 ```html
-<div id="my-image-editor" style="height: 800px"> <!-- This division element needs the css height -->
+<!-- This division element needs the css height -->
+<div id="my-image-editor" style="height: 800px">
     <canvas></canvas>
 </div>
 ```
