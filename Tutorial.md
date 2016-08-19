@@ -1,2 +1,3 @@
 - [Basic Tutorial](https://github.com/nhnent/tui.component.image-editor/wiki/Basic-Tutorial)
 - [v1.1.0 Features Reference](https://github.com/nhnent/tui.component.image-editor/wiki/v1.1.0-Features-Reference)
+- [모바일 버전 적용 방법](https://github.com/nhnent/tui.component.image-editor/wiki/%EB%AA%A8%EB%B0%94%EC%9D%BC-%EB%B2%84%EC%A0%84-%EC%A0%81%EC%9A%A9-%EB%B0%A9%EB%B2%95)
