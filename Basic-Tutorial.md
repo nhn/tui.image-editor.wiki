@@ -1,6 +1,3 @@
-# Tutorial
-    version: 1.0.0
-
 ## Basic
 Follow these 3steps to create image-editor.
 
