@@ -95,25 +95,25 @@ imageEditor.addShape('circle', {
 | ----- | ----- | --- | --- |
 | **~~_activateText_~~** | **addText** | renamed | when mousedown event occurs in 'TEXT' drawing mode |
 | **_~~addObject~~_** | - | removed | unnecessary |
-| **_~~adjustObject~~_** | **objectMoved** | renamed/changed | when user drags an object |
-| **_~~adjustObject~~_** | **objectScaled** | renamed/changed | when object is being scaled |
+| **_~~adjustObject~~_** | **objectMoved** | renamed<br>changed | when user drags an object |
+| **_~~adjustObject~~_** | **objectScaled** | renamed<br>changed | when object is being scaled |
 | ~~applyFilter~~ | - | removed | Replace it to `applyFilter()` Promise API |
 | ~~clearImage~~ | - | removed | Replace it to `loadImageFromFile()`, `loadImageFromURL()` Promise API |
 | ~~clearObjects~~ | - | removed | Replace it to `clearObjects()` Promise API |
 | **_~~editText~~_** | **textEditing** | renamed | when textbox is being edited |
-| **~~_emptyRedoStack_~~** | **redoStackChanged** | renamed/changed | Replace it to `redoStackChanged` event with length `0` |
-| **~~_emptyUndoStack_~~** | **undoStackChanged** | renamed/changed |  Replace it to `undoStackChanged` event with length `0` |
+| **~~_emptyRedoStack_~~** | **redoStackChanged** | renamed<br>changed | Replace it to `redoStackChanged` event with length `0` |
+| **~~_emptyUndoStack_~~** | **undoStackChanged** | renamed<br>changed |  Replace it to `undoStackChanged` event with length `0` |
 | ~~endCropping~~ | - | removed | unnecessary |
 | ~~endFreeDrawing~~ | - | removed | unnecessary |
 | ~~endLineDrawing~~ | - | removed | unnecessary |
 | ~~flipImage~~ | - | removed | Replace it to `flipX()`, `flipY()` Promise API |
 | ~~loadImage~~ | - | removed | Replace it to `loadImageFromFile()`, `loadImageFromURL()` Promise API |
 | **mousedown** | **mousedown** | remained | just mousedown |
-| **_~~pushRedoStack~~_** | **redoStackChanged** | renamed/changed |redo change event |
-| **_~~pushUndoStack~~_** | **undoStackChanged** | renamed/changed | undo change event |
+| **_~~pushRedoStack~~_** | **redoStackChanged** | renamed<br>changed |redo change event |
+| **_~~pushUndoStack~~_** | **undoStackChanged** | renamed<br>changed | undo change event |
 | ~~removeObject~~ | - | removed | Replace it to `removeObject()` Promise API |
 | ~~rotateImage~~ | - | removed | Replace it to `rotate()`, `setAngle()` Promise API |
-| **_~~selectObject~~_** | **objectActivated** | renamed/changed | when user selects an object |
+| **_~~selectObject~~_** | **objectActivated** | renamed<br>changed | when user selects an object |
 | ~~startCropping~~ | - | removed | unnecessary |
 | ~~startFreeDrawing~~ | - | removed | unnecessary |
 | ~~startLineDrawing~~ | - | removed | unnecessary |
