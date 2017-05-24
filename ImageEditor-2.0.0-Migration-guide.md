@@ -1,14 +1,6 @@
 **(translating)**
 
-
-이미지 에디터가 2.0.0으로 업데이트 되면서 새로운 기능이 추가되고 API가 통폐합되면서 마이그레이션을 위한 가이드를 작성한다.
-
-## 기능 추가
-* 이미지 필터 추가
-  * 필터 종류
-    * `grayscale`, `invert`, `sepia`, `sepia`, `blur`, `sharpen`, `emboss`, `removeWhite`, `brightness`, `noise`, `gradientTransparency`, `pixelate`, `tint`, `multiply`, `blend`, `colorFilter`
-  * 관련 API 목록
-    * `applyFilter`, `removeFilter`, `hasFilter`
+There are a lot of changes for ImageEditor 2.0.0 including API changes and new features. This migration document will be nicely moving 2.0.0.
 
 ## API 변경 내용
 * Drawing Mode 전환
