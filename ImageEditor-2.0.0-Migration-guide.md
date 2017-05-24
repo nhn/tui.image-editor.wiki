@@ -117,8 +117,3 @@ imageEditor.addShape('circle', {
 | ~~startCropping~~ | - | removed | unnecessary |
 | ~~startFreeDrawing~~ | - | removed | unnecessary |
 | ~~startLineDrawing~~ | - | removed | unnecessary |
-
-
-## Other changes and bug fixes
-* Can not call APIs from within callback function
-* [Remove object shape tool](https://github.com/nhnent/tui.component.image-editor/issues/16)
