@@ -2,8 +2,7 @@
 
 There are a lot of changes for ImageEditor 2.0.0 including API changes and new features. This migration document will be nicely moving 2.0.0.
 
-## Changed APIs
-* New drawing mode change APIs
+## New drawing mode change APIs
   * New APIs
     * `startDrawingMode(modeName)` starts a drawing mode
     * `stopDrawingMode()` stops current drawing mode and back to 'NORMAL' mode
@@ -26,29 +25,70 @@ imageEditor.crop(rect).then(() => {
 });
 ```
 
-* Changed APIs
+## Changed APIs
   * `removeActiveObject()` ==> `removeObject(id)`
 
-* Support Promise API
-  * All drawing APIs returns Promise and supports Undo/Redo.
-  * List of related APIs
-    * `addIcon`, `addImageObject`, `addShape`, `changeIconColor`, `changeShape`, `addText`, `changeText`, `changeTextStyle`, `resizeCanvasDimension`, `applyFilter`, `removeFilter`, `clearObjects`, `flipX`, `flipY`, `loadImageFromFile`, `loadImageFromURL`, `redo`, `undo`, `removeObject`, `resetFlip`, `rotate`, `setAngle`, `crop`, `setObjectPosition`, `setObjectProperties`
+## Use object is with all drawing APIs
+  * In versions prior to 1.4.1, the users should select an object and manipulate it which is called 'active object'. There was no way to manipulate non-selected object. After 2.0.0 version, you can manipulate not only selected object, but also non-selected objects by receiving the Object Id.
+  * To get the Object Id, use the parameter.id in Promise.then() and the event callback.
+```js
+imageEditor.addShape('circle', {
+    fill: 'red',
+    stroke: 'blue',
+    strokeWidth: 3,
+    rx: 10,
+    ry: 100,
+    isRegular: false
+}).then(function(props) {
+    console.log(props.id);
 
-* Manipulating object properties
-  * New APIs
-    * `setObjectProperties` - Set properties(width, height, opacity)
-    * `getObjectProperties` - Get properties(width, height, opacity)
-    * `setObjectPosition` - Move object with origin(`{x:0, y: 0, originX: 'left', originY: 'top'}`)
-    * `getObjectPosition` - Get object position according to origin
-    * `getCanvasSize` - Get size of canvas(`{width: number, height: number}`)
+    imageEditor.changeShape(props.id, { // change circle
+        fill: '#FFFF00',
+        strokeWidth: 10
+    });
+});
+```
+```js
+/*
+{
+    id: number
+    type: type
+    left: number,
+    top: number,
+    width: number,
+    fill: string
+    stroke: string
+    strokeWidth: number
+    opacity: number,
 
-* Use object is with all drawing APIs
-  * 이전에는 사용자가 선택한 Object(== active object)를 대상으로 API를 사용할 수 있었다. 변경된 API에서는 Object Id를 전달 받아서 사용자 선택과 무관하게 Object를 편집할 수 있도록 변경되었다.
-  * Object Id를 받는 방법은 Promise.then() 의 파라미터.id와 이벤트 콜백에서 파라미터.id를 사용한다.
+    // text object
+    text: string,
+    fontFamily: string,
+    fontSize: number,
+    fontStyle: string,
+    fontWeight: string,
+    textAlign: string,
+    textDecoration: string
+}
+*/
+imageEditor.on('objectActivated', function(props) {
+    console.log(props);
+    console.log(props.type);
+    console.log(props.id);
+});
+```
 
-* 그 외 기능 변경 및 버그 수정
-  * 콜백함수 내에서 API를 호출할 수 없는 문제
-  * 
+
+## Support Promise API
+* All drawing APIs returns Promise and supports Undo/Redo.
+* List of related APIs
+  * `addIcon`, `addImageObject`, `addShape`, `changeIconColor`
+  * `changeShape`, `addText`, `changeText`, `changeTextStyle`, 
+  * `resizeCanvasDimension`, `applyFilter`, `removeFilter`, 
+  * `clearObjects`, `flipX`, `flipY`, `loadImageFromFile`, 
+  * `loadImageFromURL`, `redo`, `undo`, `removeObject`, 
+  * `resetFlip`, `rotate`, `setAngle`, `crop`, 
+  * `setObjectPosition`, `setObjectProperties`
 
 ## 이벤트 변경 내역
 | As-Is | To-Be | 변경 | 이유 |
@@ -77,5 +117,7 @@ imageEditor.crop(rect).then(() => {
 | ~~startFreeDrawing~~ | N/A | 제거 | 상태 모드 변경은 이벤트 필요 없음. |
 | ~~startLineDrawing~~ | N/A | 제거 | 상태 모드 변경은 이벤트 필요 없음. |
 
-## 해결된 이슈
+
+## Other changes and bug fixed
+* Can not call APIs from within callback function
 * [Remove object shape tool](https://github.com/nhnent/tui.component.image-editor/issues/16)
