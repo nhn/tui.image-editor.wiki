@@ -26,7 +26,8 @@ imageEditor.crop(rect).then(() => {
 ```
 
 ## Changed APIs
-  * `removeActiveObject()` ==> `removeObject(id)`
+* `removeActiveObject()` ==> `removeObject(id)`
+* `getCurrentState()` ==> `getDrawingMode()`
 
 ## Use object is with all drawing APIs
   * In versions prior to 1.4.1, the users should select an object and manipulate it which is called 'active object'. There was no way to manipulate non-selected object. After 2.0.0 version, you can manipulate not only selected object, but also non-selected objects by receiving the Object Id.
