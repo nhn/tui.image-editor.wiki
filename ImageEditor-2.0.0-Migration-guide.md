@@ -1,5 +1,3 @@
-**(translating)**
-
 There are a lot of changes for ImageEditor 2.0.0 including API changes and new features. This migration document will be nicely moving 2.0.0.
 
 ## New drawing mode change APIs
