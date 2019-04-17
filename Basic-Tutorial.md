@@ -13,6 +13,7 @@ Load first the dependencies, and then load `image-editor.js` or `image-editor.mi
 ### 2. HTML Markup
 ImageEditor needs a division element having a canvas element.<br>
 And **the division element must have own (css)height.**
+
 ```html
 <!-- This division element needs the css height -->
 <div id="my-image-editor" style="height: 800px">
@@ -38,7 +39,12 @@ imageEditor.loadImageFromURL('img/sampleImage.jpg', 'My sample image')
 ```
 
 <br>
+
+
 ## More..
+
+
 See the API page and the sample page
-* API: http://nhnent.github.io/tui.component.image-editor/latest/
-* Sample: http://nhnent.github.io/tui.component.image-editor/latest/tutorial-basic.html
+
+* API: http://nhne.github.io/tui.component.image-editor/latest/
+* Sample: http://nhn.github.io/tui.component.image-editor/latest/tutorial-basic.html
