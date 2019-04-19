@@ -46,5 +46,5 @@ imageEditor.loadImageFromURL('img/sampleImage.jpg', 'My sample image')
 
 See the API page and the sample page
 
-* API: http://nhne.github.io/tui.component.image-editor/latest/
+* API: http://nhn.github.io/tui.component.image-editor/latest/
 * Sample: http://nhn.github.io/tui.component.image-editor/latest/tutorial-basic.html
