@@ -29,7 +29,7 @@ ImageEditor constructor needs two parameters.
   * The max height should be same the height of the division element (in this example, `#my-image-editor`).
 ```js
 // Create image editor
-var imageEditor = new tui.component.ImageEditor('#my-image-editor canvas', {
+var imageEditor = new tui.ImageEditor('#my-image-editor canvas', {
     cssMaxWidth: 1000, // Component default value: 1000
     cssMaxHeight: 800  // Component default value: 800
 });
